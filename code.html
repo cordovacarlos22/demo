@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&amp;family=Bangers&amp;family=Outfit:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "mex-green": "#00c853",
+              "mex-red": "#ff0000",
+              "mex-yellow": "#ffd600",
+              "background-dark": "#050505",
+            },
+            fontFamily: {
+              "display": ["Bangers", "cursive"],
+              "accent": ["Permanent Marker", "cursive"],
+              "sans": ["Outfit", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .papel-picado {
+            background-image: radial-gradient(circle at 10px 10px, rgba(255, 255, 255, 0.1) 2px, transparent 0);
+            background-size: 20px 20px
+        }
+        .text-stroke {
+            -webkit-text-stroke: 2px black
+        }
+        .hero-shadow {
+            text-shadow: 6px 6px 0 #ff0000, 10px 10px 0 #00c853
+        }
+        .chalk-border {
+            border: 6px solid white;
+            border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cpath d='M0,0 L100,0 L100,100 L0,100 Z' fill='none' stroke='white' stroke-width='10' stroke-dasharray='10 5'/%3E%3C/svg%3E") 20
+        }
+        .rough-texture {
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDl32NsH0iz8OBDchqT_yRcSDjnx0Rx3mJt5zsxP85vtrGicJAlT88xkuT4bX0OoBfq2lD-H7f3ne3PViYnV-oyUUM7GOvtc4vR5y-ymLstkXbgrwYrwWUJE5m2ga-e15S-xs9zCtvZpaEs38NHKtKbgfFzAQq_NBuZ3soZgstKquFHnR_RYhbmg3W-jCY5pBZDoqnBMaVu11coXL5tpybhFT3fFrLK3P8TqxPwO-2kBCdUomoWY5sVrVqReGEyz7SaXCcKDeHrO-8)
+        }
+    </style>
+<title>Taquería Sinaloa SV | EL ANTOJO EMPIEZA AQUÍ</title>
+</head>
+<body class="bg-background-dark font-sans text-slate-100 overflow-x-hidden">
+<!-- Sticky Mobile Button -->
+<div class="fixed bottom-4 left-4 right-4 z-[100] md:hidden">
+<a class="flex items-center justify-center gap-3 bg-[#00c853] text-black font-display text-2xl py-5 border-4 border-black shadow-[6px_6px_0px_white] active:translate-y-1 active:shadow-none transition-all" href="https://wa.me/50370000000">
+<span class="material-symbols-outlined text-3xl">chat</span>
+        ORDENAR POR WHATSAPP
+    </a>
+</div>
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation -->
+<header class="flex items-center justify-between border-b-[6px] border-mex-yellow px-6 py-4 lg:px-12 bg-black sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-4xl text-mex-red animate-pulse">local_fire_department</span>
+<h2 class="text-mex-yellow text-4xl font-display tracking-tight uppercase italic scale-y-110">SINALOA SV</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-10 items-center">
+<nav class="flex items-center gap-8">
+<a class="text-white text-xl font-bold hover:text-mex-red transition-colors uppercase tracking-tighter italic" href="#inicio">Inicio</a>
+<a class="text-white text-xl font-bold hover:text-mex-green transition-colors uppercase tracking-tighter italic" href="#menu">Menú</a>
+<a class="text-white text-xl font-bold hover:text-mex-yellow transition-colors uppercase tracking-tighter italic" href="#promos">Promos</a>
+</nav>
+<button class="flex min-w-[180px] cursor-pointer items-center justify-center border-4 border-black h-14 px-8 bg-mex-red text-white text-2xl font-display uppercase hover:bg-white hover:text-black transition-all transform -rotate-2 hover:rotate-0">
+<span>ORDENAR YA</span>
+</button>
+</div>
+<button class="md:hidden text-mex-yellow">
+<span class="material-symbols-outlined text-5xl">menu</span>
+</button>
+</header>
+<main class="flex flex-col">
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden py-12" id="inicio">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-black/60 z-10"></div>
+<img alt="Macro Taco Close-up" class="w-full h-full object-cover scale-110 brightness-[0.7] saturate-[1.6]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMvty5pp6UwJ0SpgsWSW_QJ0n-AVZSwd1_tkVU2fdbHl-F7-zyYzCF7gx_ipx8HoTUlcqpvokm6kY1DjRKZXicYPMtDZy9zX8vurKb-Vk_elXemeBk_SFNblHUR0PaiPqKW0C-ingxNl0ZMFNyL9-hiSL_R0d790HysETTtFB8x70UvG6dF3sZ062SpvfTww_HPCg-iv71jzUwx8w2PCYV52nZowCrr7xNN8DAtGQEbM12T4HhcqydbmrTfsmQ52mDV6OU4_YEg7Q"/>
+</div>
+<div class="relative z-20 w-full max-w-7xl px-6 flex flex-col gap-6 items-center text-center">
+<div class="bg-mex-yellow text-black px-10 py-3 font-accent text-3xl md:text-4xl -rotate-2 shadow-[10px_10px_0px_#ff0000] mb-6">
+            ¡LO MÁS CABRÓN DE EL SALVADOR!
+        </div>
+<h1 class="text-white text-7xl md:text-[12rem] font-display leading-[0.8] tracking-tighter hero-shadow uppercase italic">
+            El antojo<br/>empieza aquí 🌮
+        </h1>
+<p class="text-mex-yellow text-2xl md:text-5xl font-bold max-w-4xl bg-black/90 p-8 border-y-[6px] border-mex-green italic mt-8 uppercase tracking-tight">
+            El verdadero sabor mexicano en Ahuachapán
+        </p>
+<div class="flex flex-col md:flex-row gap-8 mt-12 w-full justify-center items-center">
+<button class="group flex min-w-[360px] md:min-w-[550px] cursor-pointer items-center justify-center gap-8 h-28 px-14 bg-mex-green text-black text-4xl md:text-6xl font-display uppercase border-[6px] border-black shadow-[15px_15px_0px_white] hover:translate-x-2 hover:translate-y-2 hover:shadow-none transition-all">
+<span class="material-symbols-outlined text-6xl group-hover:animate-bounce">chat</span>
+<span>ORDENAR POR WHATSAPP AHORA</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Promociones Section -->
+<section class="px-6 lg:px-20 py-20 bg-mex-red papel-picado border-y-[12px] border-black" id="promos">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col items-center mb-16">
+<h2 class="text-black text-7xl md:text-[10rem] font-display tracking-tighter uppercase italic transform -rotate-2 mb-2">
+                ¡EL PLAN DEL FIN!
+            </h2>
+<p class="text-white bg-black px-6 py-2 text-3xl font-accent">¡OFERTAS QUE NO CREERÁS!</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="bg-mex-yellow border-[8px] border-black p-6 flex flex-col md:flex-row items-center gap-8 relative hover:-rotate-1 transition-transform cursor-pointer group">
+<div class="bg-mex-red text-white w-48 h-48 flex flex-col items-center justify-center shadow-[8px_8px_0px_black] shrink-0 border-4 border-black -rotate-6 group-hover:rotate-0 transition-transform">
+<p class="text-8xl font-display leading-none">3x2</p>
+<p class="text-2xl font-accent">MARTES</p>
+</div>
+<div class="text-black">
+<h3 class="font-display text-6xl mb-2 uppercase italic leading-none">Tacos al Pastor</h3>
+<p class="text-black/90 text-3xl font-black uppercase italic leading-tight">Pide 2 órdenes y la 3ra va de gorra. ¡SIN MIEDO!</p>
+</div>
+<div class="absolute -top-6 -right-6 bg-black text-white px-5 py-2 font-display text-2xl rotate-12">POPULAR</div>
+</div>
+<div class="bg-black border-[8px] border-mex-green p-6 flex flex-col md:flex-row items-center gap-8 relative hover:rotate-1 transition-transform cursor-pointer group">
+<div class="bg-mex-green text-white w-48 h-48 flex flex-col items-center justify-center shadow-[8px_8px_0px_white] shrink-0 border-4 border-white rotate-6 group-hover:rotate-0 transition-transform">
+<p class="text-6xl font-display leading-none">$18.99</p>
+<p class="text-2xl font-accent">COMBO</p>
+</div>
+<div>
+<h3 class="font-display text-6xl text-mex-yellow mb-2 uppercase italic leading-none">Combo Familiar</h3>
+<p class="text-slate-100 text-3xl font-black uppercase italic leading-tight">12 TACOS + 4 BEBIDAS. ¡PA' TODA LA BANDA!</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section -->
+<section class="px-0 py-20 bg-background-dark rough-texture" id="menu">
+<div class="text-center mb-16 px-4">
+<h2 class="text-mex-yellow text-8xl md:text-[14rem] font-display uppercase italic tracking-tighter leading-[0.7] mb-8">NUESTRO MENÚ</h2>
+<p class="text-white text-4xl font-accent">¡PURITITA CALIDAD COMPA!</p>
+</div>
+<div class="flex justify-center mb-16 overflow-x-auto pb-4 px-4">
+<div class="flex gap-2 p-2 bg-zinc-900 border-4 border-zinc-800">
+<button class="bg-mex-red text-white px-12 py-5 text-4xl font-display uppercase italic tracking-widest border-2 border-black">TACOS</button>
+<button class="bg-transparent text-zinc-500 px-12 py-5 text-4xl font-display uppercase italic tracking-widest hover:text-mex-yellow transition-all">TORTAS</button>
+<button class="bg-transparent text-zinc-500 px-12 py-5 text-4xl font-display uppercase italic tracking-widest hover:text-mex-yellow transition-all">QUESADILLAS</button>
+<button class="bg-transparent text-zinc-500 px-12 py-5 text-4xl font-display uppercase italic tracking-widest hover:text-mex-yellow transition-all">SOPAS</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 border-y-8 border-mex-yellow">
+<!-- Menu Item 1 - Al Pastor -->
+<div class="group relative flex flex-col bg-black border-4 border-zinc-900 overflow-hidden">
+<div class="w-full aspect-[4/5] overflow-hidden relative">
+<img alt="Tacos Al Pastor Close-up" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-125 saturate-[1.4]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIiir9_CfFbLrzfWbD1Z1s48cP_vZC_jfM7bQTQelUANuhnzIquy4bTRoyRglJONL6qOi1OtKuy_Nb8haLSiAHIlPnIBRBW_fdWcrL7KJa_adstMr5OC65WRQkKxfar-45k39ITm7PXlbvVlOLmaDSQhgbvvm-Mg7kwW5Vz34_WCYNM-o1vUCy0xL2TyLrtJs37-CldyZlauCtMKF4V3loVkNvgbxwu3HwRIn3iMbgogpvGuUo7YVDaO_WgnmD6zPBUTADt_lyRt4"/>
+<div class="absolute top-0 left-0 bg-mex-red text-white font-display text-6xl px-6 py-4 border-b-8 border-r-8 border-black shadow-2xl">$1.50</div>
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black via-black/60 to-transparent h-64"></div>
+<div class="absolute bottom-6 left-8 right-8">
+<h3 class="text-white font-display text-7xl uppercase italic tracking-tighter mb-2 leading-none">AL PASTOR</h3>
+<p class="text-mex-yellow text-2xl font-bold leading-tight uppercase">Carne marinada al trompo, piña y harto cilantro.</p>
+</div>
+</div>
+</div>
+<!-- Menu Item 2 - Res Asada -->
+<div class="group relative flex flex-col bg-black border-4 border-zinc-900 overflow-hidden">
+<div class="w-full aspect-[4/5] overflow-hidden relative">
+<img alt="Tacos de Asada Macro" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-125 saturate-[1.4]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMvty5pp6UwJ0SpgsWSW_QJ0n-AVZSwd1_tkVU2fdbHl-F7-zyYzCF7gx_ipx8HoTUlcqpvokm6kY1DjRKZXicYPMtDZy9zX8vurKb-Vk_elXemeBk_SFNblHUR0PaiPqKW0C-ingxNl0ZMFNyL9-hiSL_R0d790HysETTtFB8x70UvG6dF3sZ062SpvfTww_HPCg-iv71jzUwx8w2PCYV52nZowCrr7xNN8DAtGQEbM12T4HhcqydbmrTfsmQ52mDV6OU4_YEg7Q"/>
+<div class="absolute top-0 left-0 bg-mex-green text-white font-display text-6xl px-6 py-4 border-b-8 border-r-8 border-black shadow-2xl">$1.75</div>
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black via-black/60 to-transparent h-64"></div>
+<div class="absolute bottom-6 left-8 right-8">
+<h3 class="text-white font-display text-7xl uppercase italic tracking-tighter mb-2 leading-none">RES ASADA</h3>
+<p class="text-mex-yellow text-2xl font-bold leading-tight uppercase">Corte de primera a la leña. ¡BIEN JUGOSITO!</p>
+</div>
+</div>
+</div>
+<!-- Menu Item 3 - Tripa -->
+<div class="group relative flex flex-col bg-black border-4 border-zinc-900 overflow-hidden">
+<div class="w-full aspect-[4/5] overflow-hidden relative">
+<img alt="Tripa Dorada Extreme Close-up" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-125 saturate-[1.4]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDYqoPNPq7nGmzzhHXAHFcE_eZSa5R0L7vLayUmNwTMLBP8w9tj_hT91VWzPoBIlr12biTh8H1NNTamT0JWJoojdrLNH7cFsfI8X-lcpXvFdC1mqHy7jhvbHOwHvnJfSssbQcdzNYGsXw-1s2gzDLJcjSynIlczy02j5pL71tWpFjz5i8ZT2p1WLd-z0LB2zMnq3cTPBbJAiMYepUceLDCoB-7eGAPTGXIyvkYKmTutfzfcZch8md0jqhXqJALzOiKgliiKlhF8qE"/>
+<div class="absolute top-0 left-0 bg-mex-yellow text-black font-display text-6xl px-6 py-4 border-b-8 border-r-8 border-black shadow-2xl">$2.00</div>
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black via-black/60 to-transparent h-64"></div>
+<div class="absolute bottom-6 left-8 right-8">
+<h3 class="text-white font-display text-7xl uppercase italic tracking-tighter mb-2 leading-none">TRIPA DORADA</h3>
+<p class="text-mex-yellow text-2xl font-bold leading-tight uppercase">Limpiecita y bien crujiente. ¡JOYA DEL NORTE!</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Call to action at bottom of menu -->
+<div class="mt-24 text-center px-4">
+<h4 class="text-white font-display text-6xl md:text-8xl uppercase italic mb-10">¿TE QUEDASTE CON HAMBRE?</h4>
+<button class="bg-mex-red text-white px-16 py-8 text-5xl font-display uppercase italic border-[6px] border-black shadow-[12px_12px_0px_white] hover:bg-mex-yellow hover:text-black transition-all">VER TODO EL MENÚ COMPLETO</button>
+</div>
+</section>
+<!-- Info & Location Section -->
+<section class="px-6 lg:px-20 py-24 bg-mex-green border-y-[12px] border-black" id="ubicacion">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="flex flex-col gap-10">
+<div class="relative">
+<h2 class="text-black text-8xl md:text-[10rem] font-display uppercase italic leading-[0.75] mb-8">DÓNDE<br/>CAERLE</h2>
+<div class="absolute -right-6 top-0 bg-white text-mex-red px-8 py-3 font-accent text-4xl rotate-12 border-4 border-black">¡YA TE VIMOS!</div>
+</div>
+<div class="space-y-8">
+<div class="bg-black p-8 border-l-[16px] border-mex-red flex items-center gap-8 group hover:translate-x-3 transition-transform">
+<span class="material-symbols-outlined text-6xl text-mex-yellow">location_on</span>
+<div>
+<h4 class="font-display text-5xl text-mex-red uppercase leading-none mb-1">UBICACIÓN</h4>
+<p class="text-white text-3xl font-bold uppercase">Calle La Mascota #456, San Salvador</p>
+</div>
+</div>
+<div class="bg-black p-8 border-l-[16px] border-mex-yellow flex items-center gap-8 group hover:translate-x-3 transition-transform">
+<span class="material-symbols-outlined text-6xl text-mex-green">schedule</span>
+<div>
+<h4 class="font-display text-5xl text-mex-yellow uppercase leading-none mb-1">HORARIOS</h4>
+<p class="text-white text-2xl font-bold uppercase">DOM - JUE: 11 AM - 10 PM</p>
+<p class="text-white text-2xl font-bold uppercase">VIE - SÁB: 11 AM - 12 AM</p>
+</div>
+</div>
+</div>
+</div>
+<div class="chalk-border bg-black h-[550px] relative shadow-[25px_25px_0px_#000]">
+<div class="absolute inset-0 bg-cover bg-center grayscale contrast-125 brightness-50" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8_j2lH8r4G-Xp-SaPy1WlxYiA6fXV4z6aFkymJk2ip-MTKKhOsmaCKWb7RdpqTCCcIzHhzIhPKmJEhkoqI4OuBlLBJWrGiCQPr8En08c_XOztWYwvRLKjpuQ3NfCuMASjQy9nK9IPv-PtKD2XDah0bghFaj-vVUfJ4i8EH-4Cy0ZBoIsrbMGgiDijkmmYnKvTS5yo7MN1pJmkcIB3lGAuvwAA4yff1N88jlh-73PKglJpOXMnZ8iC67BSw18g5B7T4f5ZZkE4en0");'></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-mex-yellow text-black p-10 border-[6px] border-black rotate-3 flex items-center gap-6 shadow-2xl scale-150">
+<span class="material-symbols-outlined text-6xl animate-bounce">location_on</span>
+<span class="font-display text-6xl uppercase tracking-widest italic">¡AQUÍ MERO!</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-black py-24 px-6 lg:px-20 text-white border-t-[12px] border-mex-yellow">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-16 border-b-8 border-zinc-900 pb-20">
+<div class="flex flex-col items-center md:items-start gap-6">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-8xl text-mex-red">restaurant_menu</span>
+<h2 class="text-8xl font-display text-mex-yellow italic uppercase tracking-tighter leading-none">TAQUERÍA<br/>SINALOA SV</h2>
+</div>
+<p class="text-zinc-500 text-4xl font-accent max-w-md text-center md:text-left">¡El mero sabor del norte en tierras cuscatlecas!</p>
+</div>
+<div class="flex gap-8">
+<a class="bg-mex-red p-8 border-[6px] border-black hover:bg-white hover:text-black transition-all transform -rotate-12 hover:rotate-0" href="#">
+<span class="material-symbols-outlined text-6xl">social_leaderboard</span>
+</a>
+<a class="bg-mex-green p-8 border-[6px] border-black hover:bg-white hover:text-black transition-all transform rotate-6 hover:rotate-0" href="#">
+<span class="material-symbols-outlined text-6xl">camera</span>
+</a>
+<a class="bg-mex-yellow text-black p-8 border-[6px] border-black hover:bg-white transition-all transform -rotate-3 hover:rotate-0" href="#">
+<span class="material-symbols-outlined text-6xl">share</span>
+</a>
+</div>
+</div>
+<div class="max-w-7xl mx-auto pt-16 flex flex-col md:flex-row justify-between items-center gap-10 text-3xl font-display tracking-widest uppercase italic">
+<p class="text-zinc-600">© 2024 TAQUERÍA SINALOA SV. ¡EL MEJOR!</p>
+<div class="flex gap-16">
+<a class="hover:text-mex-red transition-colors" href="#">Privacidad</a>
+<a class="hover:text-mex-yellow transition-colors" href="#">Términos</a>
+<a class="hover:text-mex-green transition-colors" href="#">Admin</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
